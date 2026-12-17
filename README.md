@@ -1,4 +1,4 @@
-### Hi, I'm 核桃 (Muotavkip)
+### Hi, I'm 核桃 (Muotkip)
 
 Focused on **AI Engineering** — building practical LLM applications, agent workflows, and reliable software systems across Python, Java, and Android.
 
